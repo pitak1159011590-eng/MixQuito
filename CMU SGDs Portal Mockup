@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDGs CMU Mockup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap');
+        body { font-family: 'Kanit', sans-serif; }
+        .cmu-purple { background-color: #662D91; }
+        .text-cmu { color: #662D91; }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <nav class="bg-white shadow-md fixed w-full z-10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 cmu-purple rounded-full flex items-center justify-center text-white font-bold">CMU</div>
+                <span class="text-xl font-bold text-gray-800">SDGs <span class="text-cmu">Portal</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-gray-600 font-medium">
+                <a href="#" class="text-cmu">หน้าแรก</a>
+                <a href="#" class="hover:text-cmu transition">เป้าหมาย (Goals)</a>
+                <a href="#" class="hover:text-cmu transition">รายงาน (Reports)</a>
+                <a href="#" class="hover:text-cmu transition">อันดับ (Rankings)</a>
+                <a href="#" class="px-4 py-2 cmu-purple text-white rounded-lg hover:bg-purple-800 transition">ติดต่อเรา</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative pt-24 pb-16 md:pt-32 md:pb-24 flex items-center justify-center bg-cover bg-center" style="background-image: linear-gradient(rgba(102, 45, 145, 0.8), rgba(102, 45, 145, 0.6)), url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');">
+        <div class="container mx-auto px-6 text-center text-white relative z-10">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Mung Muang for Sustainable Future</h1>
+            <p class="text-lg md:text-xl mb-8 opacity-90">มหาวิทยาลัยเชียงใหม่ มุ่งสู่การพัฒนาที่ยั่งยืนเพื่อสังคมและโลกของเรา</p>
+            <div class="flex justify-center gap-4">
+                <button class="bg-white text-cmu px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition shadow-lg">ดูโครงการเด่น</button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-cmu transition">รายงานประจำปี</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-12 bg-white -mt-10 relative z-20 container mx-auto px-6 rounded-xl shadow-lg">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-gray-200">
+            <div>
+                <h3 class="text-4xl font-bold text-cmu">Top 50</h3>
+                <p class="text-gray-500 mt-2">THE Impact Rankings</p>
+            </div>
+            <div>
+                <h3 class="text-4xl font-bold text-green-600">40%</h3>
+                <p class="text-gray-500 mt-2">ลดการปล่อยคาร์บอน</p>
+            </div>
+            <div>
+                <h3 class="text-4xl font-bold text-blue-600">100+</h3>
+                <p class="text-gray-500 mt-2">งานวิจัยเพื่อชุมชน</p>
+            </div>
+            <div>
+                <h3 class="text-4xl font-bold text-orange-500">Zero</h3>
+                <p class="text-gray-500 mt-2">Waste Campus Goal</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">เป้าหมายหลักของเรา (Key Priorities)</h2>
+            <div class="w-20 h-1 cmu-purple mx-auto"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition p-6 border-t-4 border-red-500">
+                <div class="text-red-500 font-bold mb-2">SDG 1: No Poverty</div>
+                <h3 class="text-xl font-bold mb-3">แก้ปัญหาความยากจน</h3>
+                <p class="text-gray-600 text-sm">โครงการส่งเสริมอาชีพชุมชน และนวัตกรรมเกษตรเพื่อรายได้ที่ยั่งยืน</p>
+            </div>
+             <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition p-6 border-t-4 border-green-500">
+                <div class="text-green-500 font-bold mb-2">SDG 13: Climate Action</div>
+                <h3 class="text-xl font-bold mb-3">รับมือโลกร้อน</h3>
+                <p class="text-gray-600 text-sm">CMU Smart City, การใช้พลังงานสะอาด และการจัดการพื้นที่สีเขียวในมช.</p>
+            </div>
+             <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition p-6 border-t-4 border-blue-500">
+                <div class="text-blue-500 font-bold mb-2">SDG 17: Partnerships</div>
+                <h3 class="text-xl font-bold mb-3">ความร่วมมือระดับโลก</h3>
+                <p class="text-gray-600 text-sm">เครือข่ายความร่วมมือกับองค์กรนานาชาติเพื่อขับเคลื่อนเป้าหมายร่วมกัน</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-10">
+        <div class="container mx-auto px-6 text-center">
+            <p class="opacity-75">&copy; 2025 Chiang Mai University. Sustainable Development Goals.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
